@@ -368,7 +368,17 @@
       "rpcTimeframeLabel": "Période",
       "providersLabel": "Fournisseurs",
       "otherProviders": "Autres",
-      "otherProvidersAriaLabel": "Autres fournisseurs"
+      "otherProvidersAriaLabel": "Autres fournisseurs",
+      "grpcRegionAriaLabel": "Région des abonnés gRPC",
+      "grpcAllRegions": "Toutes les régions",
+      "grpcCloudProviderLabel": "Fournisseur cloud",
+      "grpcCloudProviderAriaLabel": "Fournisseur cloud des abonnés gRPC",
+      "grpcAllCloudProviders": "Tous les fournisseurs",
+      "grpcAllSlotStatuses": "Tous les statuts de slot",
+      "grpcStreamAriaLabel": "Flux gRPC",
+      "grpcStreamLabel": "Flux",
+      "grpcCommitmentAriaLabel": "Niveau d'engagement gRPC",
+      "grpcCommitmentLabel": "Niveau d'engagement"
     },
     "tabs": {
       "overview": {
@@ -406,6 +416,10 @@
         "label": "Émetteurs Tx",
         "description": "Volume de transactions, pourboires et économie des frais pour les fournisseurs d'envoi de transactions Solana.",
         "clarification": "Les transactions représentent l'activité avec un pourboire positif durant la période sélectionnée."
+      },
+      "grpc": {
+        "label": "gRPC",
+        "description": "Décalage de diffusion, taux de perte et indisponibilité des fournisseurs gRPC pour Solana, mesurés côte à côte depuis les mêmes hôtes abonnés."
       }
     },
     "summaryAriaLabel": "Résumé {tab}",
@@ -481,6 +495,85 @@
       "totalFees": "Total des frais (SOL)",
       "medianTip": "Pourboire médian (lamports)",
       "medianFee": "Frais médian (lamports)"
+    },
+    "grpcExperience": {
+      "overviewAriaLabel": "Vue d'ensemble des fournisseurs gRPC",
+      "title": "Vue d'ensemble des fournisseurs",
+      "description": "Le décalage est mesuré par rapport à la première livraison de chaque événement parmi tous les fournisseurs. Sélectionnez des lignes du tableau pour les ajouter au graphique de tendance.",
+      "selectedCount": "{selected} sur {total} fournisseurs sélectionnés",
+      "loading": "Chargement…",
+      "tableCaption": "Latence des fournisseurs gRPC pour la région et la période sélectionnées",
+      "tableScope": "{timeframe} dernières heures · latence en ms · plus c'est bas, mieux c'est",
+      "rankingNote": "Par défaut, les fournisseurs sont triés par taux de perte, puis par décalage moyen. Sélectionnez l'en-tête d'une colonne pour trier uniquement selon cette colonne.",
+      "missRate": "Taux de perte",
+      "avgLag": "Décalage moy.",
+      "columns": {
+        "trend": "Décalage P50 dans chaque intervalle de temps sur la période sélectionnée. Les vides signifient l'absence d'observations.",
+        "missRate": "Part des mises à jour que le fournisseur n'a pas livrées dans les 5 secondes suivant le premier fournisseur : manquées ÷ (livrées + manquées). Les livraisons tardives comptent toujours comme manquées. Les mises à jour envoyées pendant que le fournisseur était déconnecté sont exclues ; ces interruptions apparaissent sous Reconnexions et, si elles constituent des pannes, sous Indisponibilité. Plus c'est bas, mieux c'est.",
+        "avg": "Moyenne, en millisecondes, du retard avec lequel chaque mise à jour livrée est arrivée après le premier fournisseur à l'avoir livrée. Les mises à jour manquées ne sont pas incluses. Plus c'est bas, mieux c'est.",
+        "p50": "Décalage médian : la moitié des mises à jour livrées sont arrivées en moins de ce nombre de millisecondes après le premier fournisseur. Plus c'est bas, mieux c'est.",
+        "p95": "95 % des mises à jour livrées sont arrivées en moins de ce nombre de millisecondes après le premier fournisseur. Indique à quel point les livraisons les plus lentes sont en retard. Plus c'est bas, mieux c'est.",
+        "p99": "99 % des mises à jour livrées sont arrivées en moins de ce nombre de millisecondes après le premier fournisseur. Seule 1 livraison sur 100 a été plus lente. Plus c'est bas, mieux c'est.",
+        "downtime": "Durée totale de panne sur la période sélectionnée, cumulée sur les flux et les régions sélectionnés. Une déconnexion est comptabilisée en totalité, sauf si le flux est rétabli dans les 10 secondes suivant la coupure lors de la première tentative de reconnexion ; ces récupérations rapides ne comptent que comme des reconnexions. Les interruptions causées par l'abonné du benchmark lui-même sont exclues.",
+        "reconnects": "Réabonnements réussis après que le fournisseur a interrompu le flux. Les connexions initiales et les interruptions causées par l'abonné du benchmark lui-même sont exclues."
+      },
+      "missRateChartTitle": "Taux de perte au fil du temps",
+      "missRateChartCaption": "Plus c'est bas, mieux c'est",
+      "missRateChartDescription": "Part des mises à jour manquées par chaque fournisseur sélectionné dans chaque intervalle de temps. Une mise à jour est manquée lorsqu'elle arrive plus de 5 secondes après le premier fournisseur, ou n'arrive pas du tout. Les mises à jour envoyées pendant qu'un fournisseur était déconnecté sont exclues, et les vides signifient l'absence d'observations.",
+      "downtime": "Indisponibilité",
+      "reconnects": "Reconnexions",
+      "trend": "Tendance P50",
+      "chartTitle": "Décalage {percentile} par rapport au fournisseur idéal",
+      "chartDescription": "Nombre de millisecondes de retard de chaque fournisseur par rapport à la première livraison du même événement. Choisissez la moyenne ou un centile pour comparer les fournisseurs sélectionnés.",
+      "chartCaption": "Plus c'est bas, mieux c'est · 0,0 = arrivé en premier",
+      "percentileLabel": "Métrique du graphique",
+      "chartDetails": "Détails du graphique",
+      "uptime": "Disponibilité",
+      "uptimeChartTitle": "Chronologie de disponibilité",
+      "uptimeChartDescription": "Les intervalles verts n'ont aucune indisponibilité enregistrée, les rouges contiennent une panne, les losanges ambre indiquent des reconnexions et le gris signifie l'absence d'observations.",
+      "uptimeObserved": "Aucune indisponibilité enregistrée",
+      "uptimeOutage": "Panne enregistrée",
+      "uptimeUnknown": "Aucune observation",
+      "uptimeReconnect": "Reconnexion",
+      "uptimeReconnectCount": "{count, plural, one {# reconnexion} many {# de reconnexions} other {# reconnexions}}",
+      "uptimeRecordedDowntime": "Indisponibilité enregistrée : {duration}, cumulée sur les flux et les régions sélectionnés. Une déconnexion est comptabilisée, sauf si le flux est rétabli dans les 10 secondes suivant la coupure lors de la première tentative de reconnexion.",
+      "uptimeInspect": "Survolez ou sélectionnez un intervalle ou un marqueur de reconnexion pour afficher son horaire et ses détails.",
+      "reconnectEvent": "{provider} · {count, plural, one {# reconnexion} many {# de reconnexions} other {# reconnexions}}",
+      "chartAriaLabel": "Décalage de diffusion {percentile} des fournisseurs sélectionnés dans {region}",
+      "emptyComparison": "Sélectionnez au moins un fournisseur dans le tableau pour voir sa tendance de latence.",
+      "methodology": {
+        "title": "Notre méthode de mesure",
+        "purpose": "Ce benchmark compare l'exhaustivité et la rapidité avec lesquelles les fournisseurs gRPC diffusent les mêmes mises à jour Solana.",
+        "setup": {
+          "title": "Même abonnement",
+          "body": "Les hôtes du benchmark de chaque région et de chaque cloud s'abonnent simultanément à tous les fournisseurs, avec le même flux et le même niveau d'engagement."
+        },
+        "slots": {
+          "title": "Mises à jour de slot",
+          "body": "Le flux de slots unique de chaque fournisseur émet tous les statuts. Les mises à jour de shred et d'exécution (FirstShredReceived, CreatedBank, Completed, Processed et Dead) sont comptabilisées dans Processed ; Confirmed et Finalized sont comptabilisées dans Finalized."
+        },
+        "lag": {
+          "title": "Décalage",
+          "body": "Nombre de millisecondes écoulées après la livraison de la même mise à jour par le premier fournisseur. Le fournisseur le plus rapide enregistre 0 ms ; le décalage est donc relatif et ne correspond pas à la latence réseau."
+        },
+        "missRate": {
+          "title": "Taux d'omission",
+          "body": "Part des mises à jour qu'un fournisseur n'a pas livrées dans les 5 secondes suivant le premier fournisseur. Les livraisons plus tardives comptent toujours comme manquées. Les mises à jour envoyées pendant qu'un fournisseur était déconnecté sont exclues."
+        },
+        "ranking": {
+          "title": "Classement",
+          "body": "Par défaut, nous trions d'abord par taux d'omission, puis par décalage moyen, de sorte qu'un flux rapide qui perd des mises à jour soit classé derrière un flux qui livre tout."
+        },
+        "availability": {
+          "title": "Indisponibilité et reconnexions",
+          "body": "Chaque déconnexion compte intégralement comme indisponibilité, sauf si le flux est rétabli dans les 10 secondes suivant la coupure dès la première tentative de reconnexion. Ces rétablissements rapides comptent uniquement comme reconnexions."
+        },
+        "freshness": {
+          "title": "Fraîcheur des données",
+          "body": "Les résultats sont agrégés par minute, et seules les minutes complètes sont publiées. Le tableau de bord se rafraîchit toutes les minutes."
+        },
+        "limits": "Les chiffres reflètent les chemins réseau des hôtes de benchmark. Utilisez-les pour comparer les fournisseurs, et non pour prédire votre propre latence."
+      }
     },
     "senderExperience": {
       "overviewAriaLabel": "Vue d'ensemble des fournisseurs d'envoi de transactions",
@@ -607,7 +700,8 @@
       "addRpcProvider": "Ajouter votre RPC",
       "source": "Agrégateur de données",
       "backfillRequests": "Demandes de remplissage rétrospectif",
-      "backfillCadence": "Les remplissages rétrospectifs sont pris en charge mensuellement le 1er."
+      "backfillCadence": "Les remplissages rétrospectifs sont pris en charge mensuellement le 1er.",
+      "grpcRefreshCadence": "Les métriques gRPC se rafraîchissent toutes les minutes à partir des minutes complètes"
     },
     "errors": {
       "title": "Données indisponibles",
@@ -2482,10 +2576,10 @@
     },
     "products": {
       "metaTitle": "Produits Solana",
-      "metaDescription": "Découvrez Solana Developer Platform, Pay.sh, Solana Data, Tokens API, x402, Agent Registry, Skills, Actions and blinks, Solana Pay, Kora, les fournisseurs RPC et la documentation.",
+      "metaDescription": "Découvrez Solana Developer Platform, Pay.sh, Solana Data, Tokens API, x402, Agent Registry, Skills, Solana Pay, Kora, les fournisseurs RPC et la documentation.",
       "eyebrow": "Produits",
       "title": "Découvrez les produits et outils Solana pour développer",
-      "description": "Explorez les API, les produits de données, les outils pour agents, les paiements, les liens de transaction, les outils de commerce et la documentation pour créer sur Solana.",
+      "description": "Explorez les API, les produits de données, les outils pour agents, les paiements, les outils de commerce et la documentation pour créer sur Solana.",
       "primaryCta": {
         "title": "Solana Developer Platform"
       },
@@ -2529,7 +2623,7 @@
           },
           {
             "title": "Couche transactions",
-            "description": "Actions, blinks, Solana Pay, Kora et la documentation sur les tokens facilitent la création de flux de transactions côté utilisateur."
+            "description": "Solana Pay, Kora et la documentation sur les tokens facilitent la création de flux de transactions côté utilisateur."
           }
         ]
       },
@@ -2572,10 +2666,10 @@
           ]
         },
         {
-          "eyebrow": "Actions utilisateur",
-          "title": "Créez des liens de transaction et des flux de paiement.",
-          "description": "Actions et blinks rendent les transactions partageables. Solana Pay et Kora prennent en charge le paiement.",
-          "cta": "Explorer les actions",
+          "eyebrow": "Paiements",
+          "title": "Créez des flux de paiement en ligne et d'encaissement.",
+          "description": "Solana Pay et Kora prennent en charge le paiement en ligne et les paiements sur le web.",
+          "cta": "Découvrir Solana Pay",
           "links": [
             {
               "title": "Solana Pay"
@@ -2614,23 +2708,23 @@
       "sections": [
         {
           "title": "Plateformes et outils",
-          "description": "Produits pour les API financières, agents, outils IA et liens de transaction.",
+          "description": "Produits pour les API financières, agents et outils IA.",
           "links": [
             {
               "title": "Solana Developer Platform",
-              "description": "APIs pour les produits financiers."
+              "description": "API pour les produits financiers."
             },
             {
               "title": "x402",
-              "description": "Ressources de paiement et outils pour l'écosystème web."
+              "description": "Ressources de paiement et outils de l'écosystème pour le web."
             },
             {
-              "title": "Agent Registry",
-              "description": "Outils d'identité et de confiance on-chain pour les agents IA."
+              "title": "Registre d'agents",
+              "description": "Outils d'identité et de confiance onchain pour les agents IA."
             },
             {
-              "title": "Skills",
-              "description": "Informations prêtes à l'emploi pour les agents IA qui développent sur Solana."
+              "title": "Compétences",
+              "description": "Informations prêtes à l'emploi pour les agents IA qui créent sur Solana."
             },
             {
               "title": "Agents et IA",
@@ -4655,7 +4749,7 @@
       },
       "oneClickCommerce": {
         "headline": "Commerce en un clic",
-        "body": "<p>Accédez à de nouvelles formes de commerce, que vous soyez plus actif en ligne ou dans la vie réelle. Les portefeuilles Solana permettent des interactions en un clic via des codes QR ou des liens, sans implication d'applications tierces.</p>\n<ul>\n  <li><a href=\"/developers/docs/tools/solana-pay\" rel=\"noopener noreferrer\" target=\"_blank\">Solana Pay</a> est un framework de paiement ouvert qui offre des transactions instantanées, des frais quasi nuls et un accès à des millions de commerçants et de consommateurs dans le monde entier via Shopify.</li>\n  <li><a href=\"https://solana.com/solutions/actions\" rel=\"noopener noreferrer\" target=\"_blank\">Solana Actions et Blinks</a> vous permettent de transformer n'importe quelle transaction onchain en un lien qui peut être partagé partout sur internet.&nbsp;</li>\n</ul>\n<p><br /></p>\n"
+        "body": "<p>Accédez à de nouvelles formes de commerce, que vous soyez plus actif en ligne ou dans la vie réelle. Les portefeuilles Solana permettent des interactions en un clic via des codes QR ou des liens, sans implication d'applications tierces.</p>\n<ul>\n  <li><a href=\"/developers/docs/tools/solana-pay\" rel=\"noopener noreferrer\" target=\"_blank\">Solana Pay</a> est un framework de paiement ouvert qui offre des transactions instantanées, des frais quasi nuls et un accès à des millions de commerçants et de consommateurs dans le monde entier via Shopify.</li>\n</ul>\n<p><br /></p>\n"
       },
       "feelessTransactions": {
         "headline": "Transactions sans frais",
@@ -9121,8 +9215,8 @@
   },
   "index": {
     "meta": {
-      "title": "Le marché des capitaux pour chaque actif sur terre",
-      "description": "Solana est le réseau haute performance qui alimente les marchés de capitaux internet, les paiements et les applications crypto. Rapide. Décentralisé. Évolutif. Économe en énergie. Solana peut traiter des milliers de transactions par seconde."
+      "title": "Solana | La blockchain pour les paiements et les marchés de capitaux",
+      "description": "Solana est une blockchain publique dédiée aux paiements, au trading et aux actifs tokenisés. Explorez l'écosystème, trouvez un portefeuille ou utilisez la documentation pour développeurs afin de créer une application."
     },
     "hero": {
       "title": "Le marché des capitaux \n<light>pour chaque actif sur terre.</light>",
@@ -9984,7 +10078,7 @@
           "body": "Routez les swaps à travers la liquidité de Solana grâce à une API d'agrégateur, ou demandez des instructions brutes pour composer un swap dans votre propre transaction.",
           "links": {
             "jupiter": "API Jupiter Swap",
-            "carbium": "Carbium Quote API"
+            "carbium": "API Carbium Quote"
           }
         },
         "liquidity": {

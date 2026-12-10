@@ -3254,7 +3254,7 @@
       "sha256": "509529dcf7943ddf0e20daaf625376b0ab43d03aed9cc584c00428eda7a89e2f"
     },
     "apps/docs/content/docs/ar/tools/index.mdx": {
-      "sha256": "31e0e511e2310ca6341fd56711bdded0b6291a972a4e893ec0b7f3842ab41c7a"
+      "sha256": "e43fcd0d4256ac28654afe50a04c76918c1dfb27a79d47ad663d4d4ab34f0c9a"
     },
     "apps/docs/content/docs/ar/tools/keychain/adding-signers.mdx": {
       "sha256": "2bf00e01cd912eac1e8e5c3044fae1a78a4c5965de0719b63bfee6ee21077077"
@@ -4922,7 +4922,7 @@
       "sha256": "3b0bf7433eab982fbef6344b911dc7a9bbda5d56eb46d8da9c81f740b14e5bcf"
     },
     "apps/docs/content/docs/de/tools/index.mdx": {
-      "sha256": "3b6adc65e004c2cf01507b3feea08813ca9439c60be433893ff6236edbb4a2dc"
+      "sha256": "1948dc961cee766139999daa4b7c4d2d2641f58ef131a899bed7eec9437f00aa"
     },
     "apps/docs/content/docs/de/tools/keychain/adding-signers.mdx": {
       "sha256": "0498d7096c7dc2241e9f22d49e4e7e36ecaf73d753fe85788527e0844c0359c1"
@@ -6590,7 +6590,7 @@
       "sha256": "f9e69189fb93ea2b21f3a8d1d243b2215f10d3681b78e18ce00e3c3c8edeae49"
     },
     "apps/docs/content/docs/el/tools/index.mdx": {
-      "sha256": "5087848f3c8043f0786fec7f8ee06918f2b1d26908d379b68297c7d79ebd319e"
+      "sha256": "aaae530485dbcea851340d4a70614130f6be2a16a9ffd1568ef0116a51e2d6e9"
     },
     "apps/docs/content/docs/el/tools/keychain/adding-signers.mdx": {
       "sha256": "37354494f3c8052f883d5fdbef785d50034c4e07a193c3b23d5f8fe98dac9e22"
@@ -8270,7 +8270,7 @@
       "sha256": "7607985e792a73490c0a77cc000e17d66dd2d46bc03fddcf096688d22486be45"
     },
     "apps/docs/content/docs/en/tools/index.mdx": {
-      "sha256": "b782ebdc0686d88e73d1717a024231093e2345ca8d03aadca65058738825ea8e"
+      "sha256": "fcc588ad0c324fd926aff48cf62be4f777fce82873f5d1c027ecc13c7e38e349"
     },
     "apps/docs/content/docs/en/tools/keychain/adding-signers.mdx": {
       "sha256": "c2d799aca5eeffac76c834ee256bb33bff1c7cec06151f8b2360ee1eb8e984d3"
@@ -9941,7 +9941,7 @@
       "sha256": "d04f783359e28d218ddf7c1cb5cf3e3d8fe49325daa03518d23eaa77a6a1bec3"
     },
     "apps/docs/content/docs/es/tools/index.mdx": {
-      "sha256": "ca996569df5f8738aea7fce2b06e702c2263e6a51a0397310af7d9323b709a22"
+      "sha256": "950ff878966c48bf5a66bd0150838c6af24b36bf279fdbfb3811e60fb0cc14ad"
     },
     "apps/docs/content/docs/es/tools/keychain/adding-signers.mdx": {
       "sha256": "bf8c803eca5e021f27bd588f9418b219b22ee4bc17c5c7fc273197f5d166bc29"
@@ -11609,7 +11609,7 @@
       "sha256": "39f3ea24c8ae7f659d77c484509d8940663e92c690f0348fea0ff2d6fe5d5e06"
     },
     "apps/docs/content/docs/fi/tools/index.mdx": {
-      "sha256": "a732407b24a301ce9c1d35470e36b42890649cd83d952235dc1bac9ec47b27d1"
+      "sha256": "950d4a0c258db52967984e9f09cd096ea56156da2b25a097999f9f34ec80cf7e"
     },
     "apps/docs/content/docs/fi/tools/keychain/adding-signers.mdx": {
       "sha256": "1d6fd20c385035dd883a32353223d5c18cb87d1390bd795497c5810d180e663b"
@@ -13277,7 +13277,7 @@
       "sha256": "463b14d1094ef25741a63fcebb74974574bf320b3af86a0626d7185b8d24a543"
     },
     "apps/docs/content/docs/fr/tools/index.mdx": {
-      "sha256": "3e9882328e37f84886321f9bf096b663f01272354ad2f47eec6964b8259614b4"
+      "sha256": "2db370d6fc2fa5a17234d867342b7ceb2e8d04b387383897ab7e5e9e7f578919"
     },
     "apps/docs/content/docs/fr/tools/keychain/adding-signers.mdx": {
       "sha256": "5e3c80e9192389b269a2de4eee86ba070d04a7d02fe5693becfd5f6add019cb4"
@@ -14945,7 +14945,7 @@
       "sha256": "c764e526719fe4aad5161b24cbe04a27fdd9fc412f3cda1063233b7b0f2baf70"
     },
     "apps/docs/content/docs/id/tools/index.mdx": {
-      "sha256": "3457ac62cd78ff63f5fbc7ef931754f33f047db7fcea2ee50abbaaa67ee161f9"
+      "sha256": "49beed6d291cc033626bc6555be21719162d9e98e3557003c7f85f7965ba5f77"
     },
     "apps/docs/content/docs/id/tools/keychain/adding-signers.mdx": {
       "sha256": "7fd653aad8a682fd4bbcd0ce80d5cba00a9e495b54924d116335250eee37375a"
@@ -16613,7 +16613,7 @@
       "sha256": "9a6cd39e5f960ac51e77336b251616457b7cde3e62ead073dd8dcf417fe54144"
     },
     "apps/docs/content/docs/it/tools/index.mdx": {
-      "sha256": "4139da8b64e970f0e1b4e136821e89b8162fc65e4fc1aa411ae63707d0da7c3f"
+      "sha256": "4f7fbc2cb83f93887415f8359893431bc66672fbbca5b2a6fb6e655255226f47"
     },
     "apps/docs/content/docs/it/tools/keychain/adding-signers.mdx": {
       "sha256": "e90122f91a939ed0e1c17f37f1f5ef17e55867655dc0d8cc9fcbe0fd44c9a79f"
@@ -18281,7 +18281,7 @@
       "sha256": "cf9e3ddbd7b1f1734e3eba1e8f093b2d0e40726087528a7239be8cdfbdde8291"
     },
     "apps/docs/content/docs/ja/tools/index.mdx": {
-      "sha256": "26398489053fe31283ddcd60bd3c7683606ce14cd78830c015c3a0e941ef31e3"
+      "sha256": "0b7471d4ddf44f641a34006f1a75c7524c33207c9b94c704b17aea6e2da3ec37"
     },
     "apps/docs/content/docs/ja/tools/keychain/adding-signers.mdx": {
       "sha256": "5aeb76e3388f018c99932de204f465807d89c1af4a941decb2ae093657c311ed"
@@ -19949,7 +19949,7 @@
       "sha256": "1c76468668db43a5f6206e592ebf1f766b723e4ec2c86bd8c6c5df72a24c4a41"
     },
     "apps/docs/content/docs/ko/tools/index.mdx": {
-      "sha256": "812cd958c9bcf12115660dca6b2419d56ea0e258c40f0e1702e0b97aa12dd69b"
+      "sha256": "388b4ec35cdf36d4dfecf82e82a71064e13274a5528b71843c41e73473ebcbfe"
     },
     "apps/docs/content/docs/ko/tools/keychain/adding-signers.mdx": {
       "sha256": "daefd2b94558fecba2ef136e0c40f6209f1ce8be958bad6052657074029f7cf1"
@@ -21617,7 +21617,7 @@
       "sha256": "1b290aa995a61a87cf59970dd32c8a8f996f74fdae73e5f9c1181096d75b0628"
     },
     "apps/docs/content/docs/nl/tools/index.mdx": {
-      "sha256": "dd99de238591a7f3a72470e08621c2450ee5f219a104423ee0300aad726e46b0"
+      "sha256": "da89a34658095e96a60998f77986c872cb6a6fe315355802eb7885dbc5148857"
     },
     "apps/docs/content/docs/nl/tools/keychain/adding-signers.mdx": {
       "sha256": "add5adfa95c2a722fbd87847bf68ce6c48af61838dbdfffe4970c310aac084b4"
@@ -23285,7 +23285,7 @@
       "sha256": "b120f1ee34993b017c39daedf201fb991e79e9bb573dead096d82690e1f6b5cf"
     },
     "apps/docs/content/docs/pl/tools/index.mdx": {
-      "sha256": "bd34e4e6b6403ea5b753279ffd1316dc57f9fe8cefc1b7f55b33176cc46cc751"
+      "sha256": "f0d54c2403a49ed85b1121e3f749a6337fabc406389807e7570d0823007b93c5"
     },
     "apps/docs/content/docs/pl/tools/keychain/adding-signers.mdx": {
       "sha256": "8fc4dd6a3cefbfea010c5d8ba78f00860c88e35b981e0139e7fa04debe010938"
@@ -24953,7 +24953,7 @@
       "sha256": "46e9aeed56a58bdaffb809c79a4ab1e542e77eaf746243812ae9cb8ffce38ba0"
     },
     "apps/docs/content/docs/pt/tools/index.mdx": {
-      "sha256": "54bc693b38a27c697376773ae3bb2f3be4a639def2fc6e50e7a29b96bf32a2cd"
+      "sha256": "d4677a722dbf9a5fc36880d86edb4b898db774a3e570c7e9e94acae06ad3d5e4"
     },
     "apps/docs/content/docs/pt/tools/keychain/adding-signers.mdx": {
       "sha256": "fd5da8ab20ff461941bfa69ef4994dfde4f69b322a88dbf28fc3e203f328ab5a"
@@ -26621,7 +26621,7 @@
       "sha256": "c2fd99738edd507aaa90ec2dd5c4dd896cf3d464eb5774f3ccff9f884ced4622"
     },
     "apps/docs/content/docs/ru/tools/index.mdx": {
-      "sha256": "46b6c94edc4f302bfbca44b5ea487584450101413567483a250210e801649c7a"
+      "sha256": "13d247212c53e6afa5ac4df31fd95da9698b99294bd917a078047107a6e88bb6"
     },
     "apps/docs/content/docs/ru/tools/keychain/adding-signers.mdx": {
       "sha256": "17311636852d585e701a1aeffd1a3f7ed666e8106c2917c9a104e595864c54b2"
@@ -28289,7 +28289,7 @@
       "sha256": "fd9ac2cf6c5cbdb3b37b7c1de4fed260ccef6412349397a4937c2d77525771d7"
     },
     "apps/docs/content/docs/tr/tools/index.mdx": {
-      "sha256": "9eabf8adf2281a87250661876bec85fad497e51577112f980c57160b4aa19039"
+      "sha256": "f92624a8a367f019b5140b3e0a775e050b52615401eb24a25f58722dd133861f"
     },
     "apps/docs/content/docs/tr/tools/keychain/adding-signers.mdx": {
       "sha256": "356be66f6243790931d4f0b2adb596ad720fecae748c9e843c1725b560466ca8"
@@ -29957,7 +29957,7 @@
       "sha256": "853094bd4723bfc1c4deb71d40560138e0eda9934ac2d13e41e9fad382b8cff2"
     },
     "apps/docs/content/docs/uk/tools/index.mdx": {
-      "sha256": "1b7428c84cc79a6555e42834f5bd7ee240da416e444404a1591750efc90ef815"
+      "sha256": "dbf7a5ec8726e1daec89dc1313e1884b816648b18e70faf41a8fe8288a7aa9ad"
     },
     "apps/docs/content/docs/uk/tools/keychain/adding-signers.mdx": {
       "sha256": "b4f41b783f07a3def4dd90f4758e4715728f078173e03960db0a6ab7acdc1aca"
@@ -31625,7 +31625,7 @@
       "sha256": "2a9f7aba87fa375d94be266709e08d1c95d5020427bf409e2cb939d200421856"
     },
     "apps/docs/content/docs/vi/tools/index.mdx": {
-      "sha256": "caf5e0cf08daa8a87bfb5365bb157c60e0a6cf1156d79673b5d34bd03d6f32ce"
+      "sha256": "4cea16e69b23c639115b68c37ad120f8fa796648cd6492a7fc45eaa0ea5f32ee"
     },
     "apps/docs/content/docs/vi/tools/keychain/adding-signers.mdx": {
       "sha256": "b47ef017b956885000ba1b50473a0222b5fef0958f7eb73ffa7b044a5f2ab6a3"
@@ -33293,7 +33293,7 @@
       "sha256": "b0b6271613e28e6c9f4bd3b52c3d078529fbc39ab728730e41a28b9d7c6fd292"
     },
     "apps/docs/content/docs/zh/tools/index.mdx": {
-      "sha256": "d1d286a044fa6f3e9f8522859a5073a20b7f5898191a8a8969ec3cea2015d388"
+      "sha256": "97b994cf9a2152435d9cdbc63107e9ef973ee151be52f4ebe74713e935696af9"
     },
     "apps/docs/content/docs/zh/tools/keychain/adding-signers.mdx": {
       "sha256": "ac1db2614abc317dde37440ea2e9a9d9b2042babcd484f188beb4b62f80aed02"
@@ -34901,61 +34901,61 @@
       "sha256": "1df76877e6636fd468cfb0d917c94fb44cb5990c47c28adbd21ebf314da97cf7"
     },
     "packages/i18n/messages/web/ar/common.json": {
-      "sha256": "8f6bf5a9016d9e6460c7f05abd93862817c7d5610fb5e4f46fee364d0666f5df"
+      "sha256": "255ceeb4719de1664c514b92532f7b15ee8c582bebbf8482cad9c84eeadb72f1"
     },
     "packages/i18n/messages/web/de/common.json": {
-      "sha256": "bb0ddd9cd8072a495e5425b2fe41f6e0b6381069d975fca4bc59aea01441a254"
+      "sha256": "3191492f48cd5392d2df76b10ce11ee2a6ea47cc7a4e3834445bc30b69a4b3e6"
     },
     "packages/i18n/messages/web/el/common.json": {
-      "sha256": "f30d4b1315dc164e3a82c09ec9d15519b9c98244cfddc0fac41cb4220b5f8893"
+      "sha256": "aa697fc441c733b82abcf87aa4c1653c635b6875366ff9c54899fd30062ff3cc"
     },
     "packages/i18n/messages/web/en/common.json": {
-      "sha256": "f1ce4170e96e33c6f0f06923e9d576a0d393a1cf60d0a1c08bfb45d6d9234a8f"
+      "sha256": "21d440221a7aa2dd10b183144058e04c2c827b7b6ad33736cc3434b51cde4ade"
     },
     "packages/i18n/messages/web/es/common.json": {
-      "sha256": "d0e142b73621fd97624fee944c60ced7b0bd34c2ded0c5e63ff43fcdcb8319e1"
+      "sha256": "42df8a5de32b34f92cac8016d22e43708edbf7c350668bfabde67367066c4f1a"
     },
     "packages/i18n/messages/web/fi/common.json": {
-      "sha256": "067f8b72b441b36a44f1919e3d2014c4a4274f889f6c86eef1aaec94f84b0846"
+      "sha256": "ef5e05216003a00115bd8aaf1d1cd006ad86e82feb3355343f83b091390b564d"
     },
     "packages/i18n/messages/web/fr/common.json": {
-      "sha256": "2b35ce89ab24b3a59389906f5013cfdf1399aee530638b41a9c6837193c8edf4"
+      "sha256": "8af3aa3721089cbc685deee3a7ca41d473ebbcb4555298eb50788e5e5b588e6c"
     },
     "packages/i18n/messages/web/id/common.json": {
-      "sha256": "499a133b10380b5f9461ea6358f6d04a18be65b8e10f82b1c23e2a194f3d698f"
+      "sha256": "e1b54b757f7d07082bca723f2a4d83869e1f7fffd7af607068bde99183224293"
     },
     "packages/i18n/messages/web/it/common.json": {
-      "sha256": "e7bd72c2b8cf75ca9b5b5c1a7b729f3cbfa71a8fdcb24dc4ed89ae4feee69afa"
+      "sha256": "c2208dc9022e1bbdcc60a5e18ba6b60bedf56545c0d2c0ffeb8785b4903cc384"
     },
     "packages/i18n/messages/web/ja/common.json": {
-      "sha256": "368c241e44ec29b24bbfb7306766538a4cbbe86d222a4a71572c96e4554a7991"
+      "sha256": "3d67aa8a7ea727ecc229873e066fc78692ae9c096246e5d54af033f629f94181"
     },
     "packages/i18n/messages/web/ko/common.json": {
-      "sha256": "7d5baad49af677a59e5f9bc9c7a7a4fab10dfe6d2ab4568331f3cbbaa4e4093d"
+      "sha256": "2a24ff6772c4cb1e8f6658afe4e87a9ecd0d7623dc86578286139623ece85cdb"
     },
     "packages/i18n/messages/web/nl/common.json": {
-      "sha256": "33ec1755bfa70e3748b718fb8711ab0270f8302c6c0e07f4f2f036ef946a0e64"
+      "sha256": "d7ef70e11056a797412115cdb15d0483fe08d8ca60c5427800f0831a663b1dcb"
     },
     "packages/i18n/messages/web/pl/common.json": {
-      "sha256": "149f9cf616e84fafa38ecba0adceefd5e97e19320b0fa903368eaa1e5a2c87d1"
+      "sha256": "3e7950d69336789aa4c5c661fdbee22fb39575b2fc68ba0446545aa806b53b13"
     },
     "packages/i18n/messages/web/pt/common.json": {
-      "sha256": "68d781756af284f4690f9700e21a79b7984627e831cb960f3d26a2fcafadfea1"
+      "sha256": "5f2ff3adbc37169039ef5aa04a89f0e30cdf838b6f30d7ce20a455d8281babcd"
     },
     "packages/i18n/messages/web/ru/common.json": {
-      "sha256": "01b70aa206538a5c934dccd8cf959e3a1ff7c08d9ae04c900bcb3c57cf5d6a1f"
+      "sha256": "7dcd425f4b2030bdaf639d5bd7f1ed8e4b379be386528d31c6c52d0a0918ee9b"
     },
     "packages/i18n/messages/web/tr/common.json": {
-      "sha256": "a64047ed380ad69388f6df7872211ada17cba4cccd273cb42e1770abefbc14d3"
+      "sha256": "60f140e4a69c9e305f9c90d3b100828800999252e6ffd830967b837bc843c314"
     },
     "packages/i18n/messages/web/uk/common.json": {
-      "sha256": "3f1c78e96802e15d4fb9a6736a4288e018db5833753d2e35f7f8cf42444f4a56"
+      "sha256": "95e4357d198a299a2c699e516129ac42ab70c96097521dddb79b489d75a3162d"
     },
     "packages/i18n/messages/web/vi/common.json": {
-      "sha256": "3725bc33914e0ce5d6fe8c7ebb7ebeff64519d2b21d09913f15e47153209dad1"
+      "sha256": "e5bbeab15581b192ce2daca5246303990de4acd91de125489fb7f4eb9e180bb6"
     },
     "packages/i18n/messages/web/zh/common.json": {
-      "sha256": "2d98cf516063ff829dfaa67d2af3607f47602e8164f1195a63a904f3002a2f56"
+      "sha256": "6237e73f349a0a8e8ea29570df71ec0776d875eb8d78091cb96d3a202382b879"
     }
   }
 }

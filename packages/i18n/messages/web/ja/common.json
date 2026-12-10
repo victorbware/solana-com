@@ -368,7 +368,17 @@
       "rpcTimeframeLabel": "時間枠",
       "providersLabel": "プロバイダー",
       "otherProviders": "その他",
-      "otherProvidersAriaLabel": "その他のプロバイダー"
+      "otherProvidersAriaLabel": "その他のプロバイダー",
+      "grpcRegionAriaLabel": "gRPCサブスクライバーのリージョン",
+      "grpcAllRegions": "すべてのリージョン",
+      "grpcCloudProviderLabel": "クラウドプロバイダー",
+      "grpcCloudProviderAriaLabel": "gRPCサブスクライバーのクラウドプロバイダー",
+      "grpcAllCloudProviders": "すべてのプロバイダー",
+      "grpcAllSlotStatuses": "すべてのslotステータス",
+      "grpcStreamAriaLabel": "gRPCストリーム",
+      "grpcStreamLabel": "ストリーム",
+      "grpcCommitmentAriaLabel": "gRPCコミットメント",
+      "grpcCommitmentLabel": "コミットメント"
     },
     "tabs": {
       "overview": {
@@ -406,6 +416,10 @@
         "label": "Txセンダー",
         "description": "Solanaトランザクション送信プロバイダー全体のトランザクション量、チップ、および手数料の経済性。",
         "clarification": "トランザクションは、選択した時間枠内でポジティブなチップを伴うアクティビティを表します。"
+      },
+      "grpc": {
+        "label": "gRPC",
+        "description": "Solana gRPCプロバイダーのストリーミング遅延、ミス率、ダウンタイムを、同じサブスクライバーホストから並べて測定しています。"
       }
     },
     "summaryAriaLabel": "{tab}の概要",
@@ -481,6 +495,85 @@
       "totalFees": "手数料合計 (SOL)",
       "medianTip": "チップの中央値 (lamports)",
       "medianFee": "手数料の中央値 (lamports)"
+    },
+    "grpcExperience": {
+      "overviewAriaLabel": "gRPCプロバイダーの概要",
+      "title": "プロバイダーの概要",
+      "description": "遅延は、全プロバイダーのうち各イベントが最初に配信された時点を基準に測定しています。表の行を選択すると、トレンドチャートに追加されます。",
+      "selectedCount": "{total}件中{selected}件のプロバイダーを選択中",
+      "loading": "読み込み中…",
+      "tableCaption": "選択したリージョンと時間枠のgRPCプロバイダーのレイテンシー",
+      "tableScope": "直近{timeframe} · レイテンシー（ms） · 低いほど良い",
+      "rankingNote": "デフォルトでは、プロバイダーをミス率、次に平均遅延の順で並べ替えます。列見出しを選択すると、その列のみで並べ替えます。",
+      "missRate": "ミス率",
+      "avgLag": "平均遅延",
+      "columns": {
+        "trend": "選択した時間枠における各時間バケットのP50遅延。空白は観測データがないことを示します。",
+        "missRate": "最初のプロバイダーから5秒以内にプロバイダーが配信しなかった更新の割合：未配信 ÷（配信済み + 未配信）。それより遅れて配信された場合も未配信として数えます。プロバイダーが切断されている間に送信された更新は除外されます。これらの欠落は「再接続」に、また障害に該当する場合は「ダウンタイム」に表示されます。低いほど良い。",
+        "avg": "配信された各更新が、最初に配信したプロバイダーより平均で何ミリ秒遅れて到着したか。未配信の更新は含まれません。低いほど良い。",
+        "p50": "遅延の中央値：配信された更新の半数が、最初のプロバイダーからこのミリ秒数以内に到着しました。低いほど良い。",
+        "p95": "配信された更新の95%が、最初のプロバイダーからこのミリ秒数以内に到着しました。遅い配信がどの程度遅れるかを示します。低いほど良い。",
+        "p99": "配信された更新の99%が、最初のプロバイダーからこのミリ秒数以内に到着しました。これより遅かった配信は100件中1件だけです。低いほど良い。",
+        "downtime": "選択した時間枠における合計障害時間（選択したストリームとリージョン全体の合計）。切断は、最初の再接続試行で切断から10秒以内にストリームが復旧した場合を除き、全時間が加算されます。この短時間での復旧は再接続としてのみ数えます。ベンチマーク自身のサブスクライバーに起因する中断は除外されます。",
+        "reconnects": "プロバイダーがストリームを切断した後の再サブスクリプションの成功回数。初回接続と、ベンチマーク自身のサブスクライバーに起因する中断は除外されます。"
+      },
+      "missRateChartTitle": "ミス率の推移",
+      "missRateChartCaption": "低いほど良い",
+      "missRateChartDescription": "各時間バケットにおいて、選択した各プロバイダーが取りこぼした更新の割合。更新が最初のプロバイダーより5秒を超えて遅れて到着した場合、または到着しなかった場合に、ミスとして扱います。プロバイダーが切断されている間に送信された更新は除外され、空白は観測データがないことを示します。",
+      "downtime": "ダウンタイム",
+      "reconnects": "再接続",
+      "trend": "P50トレンド",
+      "chartTitle": "{percentile}遅延（理想的なプロバイダーとの比較）",
+      "chartDescription": "各プロバイダーが、同じイベントの最初の配信よりも何ミリ秒遅れているか。平均またはパーセンタイルを選択して、選択したプロバイダーを比較します。",
+      "chartCaption": "低いほど良い · 0.0 = 最初に到着",
+      "percentileLabel": "チャートの指標",
+      "chartDetails": "チャートの詳細",
+      "uptime": "稼働時間",
+      "uptimeChartTitle": "稼働時間のタイムライン",
+      "uptimeChartDescription": "緑のバケットはダウンタイムの記録なし、赤のバケットは障害を含み、琥珀色のひし形は再接続、灰色は観測なしを示します。",
+      "uptimeObserved": "ダウンタイムの記録なし",
+      "uptimeOutage": "障害を記録",
+      "uptimeUnknown": "観測なし",
+      "uptimeReconnect": "再接続",
+      "uptimeReconnectCount": "{count, plural, other {#回の再接続}}",
+      "uptimeRecordedDowntime": "記録されたダウンタイム：{duration}（選択したストリームとリージョン全体の合計）。切断は、最初の再接続試行で切断から10秒以内にストリームが復旧した場合を除き、カウントされます。",
+      "uptimeInspect": "バケットまたは再接続マーカーにカーソルを合わせるか選択すると、その時刻と詳細が表示されます。",
+      "reconnectEvent": "{provider} · {count, plural, other {#回の再接続}}",
+      "chartAriaLabel": "{region}で選択したプロバイダーの{percentile}ストリーミング遅延",
+      "emptyComparison": "テーブルでプロバイダーを1つ以上選択すると、レイテンシーの推移が表示されます。",
+      "methodology": {
+        "title": "測定方法",
+        "purpose": "このベンチマークは、gRPCプロバイダーが同じSolanaの更新をどれだけ漏れなく、どれだけ速くストリーミングするかを比較します。",
+        "setup": {
+          "title": "同一のサブスクリプション",
+          "body": "各リージョン・各クラウドのベンチマークホストが、同じストリームとコミットメントで、すべてのプロバイダーに同時にサブスクライブします。"
+        },
+        "slots": {
+          "title": "slotの更新",
+          "body": "各プロバイダーの単一のslotストリームは、すべてのステータスを配信します。Shredと実行の更新(FirstShredReceived、CreatedBank、Completed、Processed、Dead)はProcessedとして、ConfirmedとFinalizedはFinalizedとして集計されます。"
+        },
+        "lag": {
+          "title": "ラグ",
+          "body": "最初のプロバイダーが同じ更新を配信してからの経過ミリ秒数です。最速のプロバイダーは0 msと記録されるため、ラグは相対値であり、ネットワークレイテンシーではありません。"
+        },
+        "missRate": {
+          "title": "ミス率",
+          "body": "最初のプロバイダーから5秒以内に配信されなかった更新の割合です。遅れて配信された場合も未配信として扱われます。プロバイダーが切断されていた間に送信された更新は除外されます。"
+        },
+        "ranking": {
+          "title": "ランキング",
+          "body": "デフォルトでは、まずミス率、次に平均ラグの順で並べ替えます。そのため、高速でも更新を取りこぼすストリームは、すべてを配信するストリームより下位になります。"
+        },
+        "availability": {
+          "title": "ダウンタイムと再接続",
+          "body": "切断は、最初の再接続試行で切断から10秒以内にストリームが復旧した場合を除き、全期間がダウンタイムとしてカウントされます。こうした短時間での復旧は、再接続としてのみカウントされます。"
+        },
+        "freshness": {
+          "title": "データの鮮度",
+          "body": "結果は1分単位で集計され、完了した分のデータのみが公開されます。ダッシュボードは毎分更新されます。"
+        },
+        "limits": "数値はベンチマークホストのネットワーク経路を反映したものです。プロバイダー同士の比較にご利用ください。ご自身のレイテンシーの予測には使用できません。"
+      }
     },
     "senderExperience": {
       "overviewAriaLabel": "トランザクション送信者プロバイダーの概要",
@@ -607,7 +700,8 @@
       "addRpcProvider": "RPCを追加する",
       "source": "データアグリゲーター",
       "backfillRequests": "バックフィルリクエスト",
-      "backfillCadence": "バックフィルは毎月1日にサポートされます。"
+      "backfillCadence": "バックフィルは毎月1日にサポートされます。",
+      "grpcRefreshCadence": "gRPCメトリクスは、完了した分のデータから毎分更新されます"
     },
     "errors": {
       "title": "データを利用できません",
@@ -2482,10 +2576,10 @@
     },
     "products": {
       "metaTitle": "Solana製品",
-      "metaDescription": "Solana Developer Platform、Pay.sh、Solana Data、Tokens API、x402、Agent Registry、Skills、Actions and blinks、Solana Pay、Kora、RPCプロバイダー、ドキュメントをご覧ください。",
+      "metaDescription": "Solana Developer Platform、Pay.sh、Solana Data、Tokens API、x402、Agent Registry、Skills、Solana Pay、Kora、RPCプロバイダー、ドキュメントをご覧ください。",
       "eyebrow": "製品",
       "title": "構築のためのSolana製品とツールを探す",
-      "description": "Solana上での開発に向けたAPI、データ製品、エージェントツール、決済、トランザクションリンク、コマースツール、ドキュメントをご覧ください。",
+      "description": "Solana上での開発に向けたAPI、データ製品、エージェントツール、決済、コマースツール、ドキュメントをご覧ください。",
       "primaryCta": {
         "title": "Solana Developer Platform"
       },
@@ -2529,7 +2623,7 @@
           },
           {
             "title": "トランザクションレイヤー",
-            "description": "アクション、ブリンク、Solana Pay、Kora、トークンドキュメントが、ユーザー向けトランザクションフローの構築を支援します。"
+            "description": "Solana Pay、Kora、トークンドキュメントが、ユーザー向けトランザクションフローの構築を支援します。"
           }
         ]
       },
@@ -2572,10 +2666,10 @@
           ]
         },
         {
-          "eyebrow": "ユーザーアクション",
-          "title": "トランザクションリンクとチェックアウトフローを作成。",
-          "description": "ActionsとBlinksでトランザクションを共有可能にします。Solana PayとKoraがチェックアウトをサポートします。",
-          "cta": "アクションを見る",
+          "eyebrow": "決済",
+          "title": "チェックアウトと決済フローを構築します。",
+          "description": "Solana PayとKoraがチェックアウトとウェブ決済をサポートします。",
+          "cta": "Solana Payを見る",
           "links": [
             {
               "title": "Solana Pay"
@@ -2614,19 +2708,19 @@
       "sections": [
         {
           "title": "プラットフォームとツール",
-          "description": "金融API、エージェント、AIツール、トランザクションリンク向けの製品。",
+          "description": "金融API、エージェント、AIツール向けの製品。",
           "links": [
             {
-              "title": "Solana デベロッパープラットフォーム",
-              "description": "金融商品向けAPI。"
+              "title": "Solana Developer Platform",
+              "description": "金融プロダクト向けのAPI。"
             },
             {
               "title": "x402",
-              "description": "ウェブ向け決済リソースとエコシステムツール。"
+              "description": "ウェブ向けの決済リソースとエコシステムツール。"
             },
             {
               "title": "エージェントレジストリ",
-              "description": "AIエージェント向けのオンチェーンID・信頼性ツール。"
+              "description": "AIエージェント向けのオンチェーンIDと信頼性のツール。"
             },
             {
               "title": "スキル",
@@ -2634,7 +2728,7 @@
             },
             {
               "title": "エージェントとAI",
-              "description": "AIツール、エージェントキット、サンプル集。"
+              "description": "AIツール、エージェントキット、サンプル。"
             }
           ]
         },
@@ -4655,7 +4749,7 @@
       },
       "oneClickCommerce": {
         "headline": "ワンクリックコマース",
-        "body": "<p>オンラインでもオフラインでも、新しい形のコマースにアクセスできます。Solanaウォレットは、サードパーティアプリを介さずに、QRコードやリンクを通じてワンクリックでのやり取りを可能にします。</p>\n<ul>\n  <li><a href=\"/developers/docs/tools/solana-pay\" rel=\"noopener noreferrer\" target=\"_blank\">Solana Pay</a>は、即時取引、ほぼゼロの手数料、そしてShopifyを通じて世界中の何百万もの加盟店と消費者へのアクセスを提供するオープンペイメントフレームワークです。</li>\n  <li><a href=\"https://solana.com/solutions/actions\" rel=\"noopener noreferrer\" target=\"_blank\">Solana ActionsとBlinks</a>を使用すると、あらゆるオンチェーン取引をインターネット上のどこでも共有できるリンクに変換できます。&nbsp;</li>\n</ul>\n<p><br /></p>\n"
+        "body": "<p>オンラインでもオフラインでも、新しい形のコマースにアクセスできます。Solanaウォレットは、サードパーティアプリを介さずに、QRコードやリンクを通じてワンクリックでのやり取りを可能にします。</p>\n<ul>\n  <li><a href=\"/developers/docs/tools/solana-pay\" rel=\"noopener noreferrer\" target=\"_blank\">Solana Pay</a>は、即時取引、ほぼゼロの手数料、そしてShopifyを通じて世界中の何百万もの加盟店と消費者へのアクセスを提供するオープンペイメントフレームワークです。</li>\n</ul>\n<p><br /></p>\n"
       },
       "feelessTransactions": {
         "headline": "手数料無料の取引",
@@ -9121,8 +9215,8 @@
   },
   "index": {
     "meta": {
-      "title": "地球上のあらゆる資産のための資本市場",
-      "description": "Solanaは、インターネット資本市場、決済、暗号アプリケーションを支える高性能ネットワークです。高速。分散型。スケーラブル。エネルギー効率に優れています。Solanaは毎秒数千のトランザクションを処理できます。"
+      "title": "Solana | 決済と資本市場のためのブロックチェーン",
+      "description": "Solanaは、決済、トレード、トークン化資産のためのパブリックブロックチェーンです。エコシステムを探索したり、ウォレットを見つけたり、開発者向けドキュメントでアプリを構築したりできます。"
     },
     "hero": {
       "title": "地球上のあらゆる資産のための\n<light>資本市場。</light>",
